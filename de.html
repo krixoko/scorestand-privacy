@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Datenschutzerklärung für ScoreStand</title>
+  <link rel="canonical" href="https://krixoko.github.io/scorestand-privacy/de.html">
+  <link rel="alternate" hreflang="de" href="https://krixoko.github.io/scorestand-privacy/de.html">
+  <link rel="alternate" hreflang="en" href="https://krixoko.github.io/scorestand-privacy/">
+  <link rel="alternate" hreflang="x-default" href="https://krixoko.github.io/scorestand-privacy/">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #F7F6F2;
+      --surface: #EFECE5;
+      --fg: #16181C;
+      --muted: #52565E;
+      --accent: #C84B31;
+      --hairline: rgba(22, 24, 28, 0.12);
+      font: 17px/1.65 system-ui, -apple-system, sans-serif;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #111316;
+        --surface: #1A1D22;
+        --fg: #F2F0EC;
+        --muted: #A4A9B2;
+        --accent: #E06348;
+        --hairline: rgba(242, 240, 236, 0.14);
+      }
+    }
+    body {
+      max-width: 46rem;
+      margin: 2.5rem auto;
+      padding: 0 1.25rem 3rem;
+      background: var(--bg);
+      color: var(--fg);
+    }
+    nav {
+      display: flex;
+      justify-content: flex-end;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid var(--hairline);
+      margin-bottom: 1.75rem;
+    }
+    a { color: var(--accent); text-underline-offset: 3px; }
+    h1, h2 { line-height: 1.25; }
+    h2 { margin-top: 2rem; font-size: 1.25rem; }
+    .meta { color: var(--muted); }
+    address { font-style: normal; }
+  </style>
+</head>
+<body>
+<nav><a href="./" hreflang="en">English</a></nav>
+<main>
+  <h1>Datenschutzerklärung für ScoreStand</h1>
+  <p class="meta">Stand 1. Dezember 2026</p>
+
+  <h2>Verantwortlicher</h2>
+  <address>
+    Alex Ovcinnikov<br>
+    c/o IP-Management #6542<br>
+    Ludwig-Erhard-Straße 18<br>
+    20459 Hamburg, Deutschland<br>
+    <a href="mailto:kroxoko@gmail.com">kroxoko@gmail.com</a>
+  </address>
+
+  <h2>Lokale Notenbibliothek, Übe-Log und Backups</h2>
+  <p>ScoreStand ist ein Offline-Notenständer. Alle importierten PDF-Noten, Bilder, ChordPro-Dateien, Notiz-Ebenen, Setlists, Lesezeichen, Übe-Log-Sitzungen und Playbacks werden ausschließlich lokal auf deinem Android-Gerät gespeichert. Die App benötigt kein Nutzerkonto und verwendet keine eigene Analyse oder Telemetrie.</p>
+  <p>Manuelle ZIP-Backups und CSV-Exporte des Übe-Logs speicherst du selbst über den Android-Dateidialog am gewünschten Ort. Wählst du dabei einen Cloud-Speicher, gelten dessen Datenschutzbedingungen.</p>
+
+  <h2>Mikrofon-Aufnahmen</h2>
+  <p>ScoreStand fragt die Mikrofonberechtigung (<code>RECORD_AUDIO</code>) nur ab, wenn du im Bühnenmodus auf <em>Übe-Take aufnehmen</em> tippst. Erstellte <code>.m4a</code>-Aufnahmen bleiben ausschließlich im privaten lokalen App-Speicher auf deinem Gerät und werden niemals hochgeladen oder übertragen.</p>
+
+  <h2>Lokales WLAN, Band-Sync, QR-Scan und USB-MIDI</h2>
+  <p>Die optionale WLAN-Übertragung und Band- &amp; Chor-Sync starten unverschlüsselte HTTP-Server ausschließlich innerhalb deines lokalen WLANs, solange du sie aktivierst. Network Service Discovery (NSD) kündigt dabei den Dienst <code>_scorestand._tcp</code> samt Gerätenamen im lokalen Netz an, und Band-Sync überträgt den Titel, die interne ID und die aktuelle Seitenposition an verbundene Mitspieler im selben WLAN. Eine Übertragung über externe Server findet nicht statt.</p>
+  <p>Das Scannen von Band-Sync-QR-Codes oder Papiernoten nutzt Google Play services Code Scanner bzw. Document Scanner, sodass ScoreStand selbst keine Kameraberechtigung benötigt. Angeschlossene USB- oder System-MIDI-Geräte werden nur lokal genutzt.</p>
+
+  <h2>Werbung und Einwilligung</h2>
+  <p>In der kostenlosen Version zeigt ScoreStand am unteren Rand von Bibliothek, Setlists und Einstellungen ein adaptives Banner von Google AdMob. Der Bühnenmodus ist immer werbefrei. Google kann zur Anzeigenauslieferung, Messung und Betrugsabwehr IP-Adresse, ungefähren Standort, Geräte- und Werbekennungen, Interaktionen sowie Diagnosedaten verarbeiten. Siehe <a href="https://policies.google.com/privacy">Googles Datenschutzerklärung</a> und <a href="https://policies.google.com/technologies/partner-sites">Googles Hinweise zur Datennutzung bei Partnern</a>.</p>
+  <p>Google User Messaging Platform prüft beim App-Start, welche Einwilligung erforderlich ist (Art. 6 Abs. 1 lit. a DSGVO). Sofern Google die Option bereitstellt, kannst du deine Auswahl unter <strong>Einstellungen → Werbefrei &amp; Datenschutz → Datenschutzeinstellungen verwalten</strong> anpassen oder widerrufen.</p>
+
+  <h2>Einmalkauf „Werbung entfernen“</h2>
+  <p>Google Play wickelt den optionalen Einmalkauf über dein Google-Play-Konto ab. ScoreStand erhält lediglich die zur Prüfung und Freischaltung erforderlichen Kaufdaten (Art. 6 Abs. 1 lit. b DSGVO); Zahlungsdaten verarbeitet allein Google Play.</p>
+
+  <h2>Löschung, Kinder und Betroffenenrechte</h2>
+  <p>Du kannst Stücke, Aufnahmen und Setlists direkt in ScoreStand löschen oder sämtliche App-Daten durch Leeren des App-Speichers bzw. Deinstallation entfernen. Die App richtet sich nicht an Kinder.</p>
+  <p>GitHub Pages stellt diese Seite bereit und verarbeitet technische Verbindungsdaten wie IP-Adressen ohne eigene Analyse- oder Werbeskripte. Bei einer E-Mail-Anfrage werden Absender und Inhalt ausschließlich zur Bearbeitung gespeichert. Nach der DSGVO bestehen Rechte auf Auskunft, Berichtigung, Löschung, Einschränkung, Datenübertragbarkeit, Widerspruch sowie Beschwerde bei einer Datenschutzaufsichtsbehörde.</p>
+</main>
+</body>
+</html>
